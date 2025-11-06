@@ -1,0 +1,16 @@
+/* App.css - Estilos adicionales */
+
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+/* Animaciones suaves */
+* {
+  transition: background-color 0.3s ease;
+}
